@@ -31,7 +31,7 @@ defaults:
     shell: pwsh
 
 jobs:
-  secure-rdp:
+  secure-ytdl-web:
     runs-on: windows-2025
     timeout-minutes: 360
     steps:
