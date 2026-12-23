@@ -1,5 +1,5 @@
 name: 🎬 ytdl-web Server
-# 📄 Suggested filename: .github/workflows/ytdl-web-hybrid-tunnel.yml
+# 📄 Suggested filename: .github/workflows/ytdl-web-desktop.yml
 #    (Any filename works — the chain-rotation step detects its own file automatically.)
 #
 # 🔀 Hybrid Tunnel Mode:
@@ -522,7 +522,7 @@ jobs:
           # Detect this workflow's own filename (e.g. "owner/repo/.github/workflows/x.yml@refs/heads/main")
           $workflowRef  = "${{ github.workflow_ref }}"
           $workflowFile = Split-Path -Leaf (($workflowRef -split '@')[0])
-          if (-not $workflowFile) { $workflowFile = "ytdl-web-hybrid-tunnel.yml" }
+          if (-not $workflowFile) { $workflowFile = "ytdl-web-desktop.yml" }
 
           $next = $loops - 1
           Write-Host "🔁 Dispatching next iteration of $workflowFile`: $next remaining..."
